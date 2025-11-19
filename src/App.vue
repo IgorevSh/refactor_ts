@@ -1,18 +1,13 @@
-<template>
-  <img alt="Vue logo" src="./assets/logo.png" />
-  <HelloWorld msg="Welcome to Your Vue.js + TypeScript App" />
-</template>
+<template><user-table></user-table></template>
+<script>
+import UserTable from "@/components/UserTable.vue";
 
-<script lang="ts">
-import { defineComponent } from "vue";
-import HelloWorld from "./components/HelloWorld.vue";
-
-export default defineComponent({
+export default {
   name: "App",
   components: {
-    HelloWorld,
+    UserTable,
   },
-});
+};
 </script>
 
 <style>
